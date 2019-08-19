@@ -23,7 +23,7 @@ I'd like to thank those who have donated to help support this project.
 ![](https://github.com/robinhilliard.png?size=40)
 ![](https://github.com/dmt.png?size=40)
 ![](https://github.com/jfcloutier.png?size=40)
-![](https://github.com/GrayBeamTechnology.png?size=40)
+<img src="https://github.com/GrayBeamTechnology.png" width="40px" />
 ![](https://github.com/achedeuzot.png?size=40)
 ![](https://github.com/mirrec.png?size=40)
 ![](https://github.com/nathancyam.png?size=40)
@@ -48,7 +48,7 @@ I'd like to thank those who have donated to help support this project.
 ![](https://github.com/pgrunwald.png?size=40)
 ![](https://github.com/ciroque.png?size=40)
 ![](https://github.com/williamgueiros.png?size=40)
-![](https://github.com/notriddle.png?size=40)
+<img src="https://github.com/notriddle.png" width="40px" />
 ![](https://github.com/seeekr.png?size=40)
 ![](https://github.com/ArtemGordinsky.png?size=40)
 ![](https://github.com/kvakvs.png?size=40)
