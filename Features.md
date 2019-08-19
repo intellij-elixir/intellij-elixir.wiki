@@ -1,3 +1,36 @@
+* [Features](#features)
+    * [Project](#project)
+    * [Project Structure](#project-structure)
+    * [Project Settings](#project-settings)
+    * [Module Settings](#module-settings)
+    * [New Elixir File](#new-elixir-file)
+    * [Syntax Highlighting and Semantic Annotation](#syntax-highlighting-and-semantic-annotation)
+    * [Grammar parsing](#grammar-parsing)
+    * [Inspections](#inspections)
+    * [Quick Fixes](#quick-fixes)
+    * [Commenter](#commenter)
+    * [Credo](#credo)
+    * [Debugger](#debugger)
+    * [Delimiters](#delimiters)
+    * [Embedded Elixir (EEx) Templates](#embedded-elixir-eex-templates-)
+    * [Building/Compiling](#buildingcompiling)
+    * [Live Templates](#live-templates)
+    * [Run/Debug Configurations](#rundebug-configurations)
+    * [.beam Files](#beam-files)
+    * [Completion](#completion)
+    * [Go To Declaration](#go-to-declaration)
+    * [Formatting](#formatting)
+    * [Go To Related](#go-to-related)
+    * [Go To Symbol](#go-to-symbol)
+    * [Go To Test](#go-to-test)
+    * [Go To Test Subject](#go-to-test-subject)
+    * [Find Usages and Show Usages](#find-usages-and-show-usages)
+    * [Refactor](#refactor)
+    * [SDK](#sdk)
+    * [Structure](#structure)
+
+
+## Features
 | Feature                                     | [Rich](#ides) | [Small](#ides) | Alternative                                                                           |
 |---------------------------------------------|---------------|----------------|---------------------------------------------------------------------------------------|
 | Project                                     | Yes           | No             | 1. Open directory<br/>2. [Setup the SDK](#small-ides)                                |
