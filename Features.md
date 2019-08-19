@@ -364,10 +364,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
       <td></td>
       <td><code>String</code></td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Alias.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Alias.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Alias.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Alias.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -381,10 +381,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
         </ul>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Atom.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Atom.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Atom.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Atom.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -398,10 +398,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
         </ul>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Braces%20and%20Operators/Bit.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Braces%20and%20Operators/Bit.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Braces%20and%20Operators/Bit.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Braces%20and%20Operators/Bit.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -415,10 +415,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
         </ul>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Braces%20and%20Operators/Braces.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Braces%20and%20Operators/Braces.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Braces%20and%20Operators/Braces.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Braces%20and%20Operators/Braces.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -432,10 +432,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
         </ul>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Braces%20and%20Operators/Brackets.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Braces%20and%20Operators/Brackets.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Braces%20and%20Operators/Brackets.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Braces%20and%20Operators/Brackets.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -444,10 +444,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
       <td></td>
       <td><code>?</code></td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Braces%20and%20Operators/Character%20Token.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Braces%20and%20Operators/Character%20Token.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Braces%20and%20Operators/Character%20Token.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Braces%20and%20Operators/Character%20Token.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -456,10 +456,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
       <td></td>
       <td><code>,</code></td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Braces%20and%20Operators/Comma.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Braces%20and%20Operators/Comma.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Braces%20and%20Operators/Comma.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Braces%20and%20Operators/Comma.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -468,10 +468,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
       <td></td>
       <td><code>.</code></td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Braces%20and%20Operators/Dot.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Braces%20and%20Operators/Dot.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Braces%20and%20Operators/Dot.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Braces%20and%20Operators/Dot.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -485,10 +485,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
         </ul>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Braces%20and%20Operators/Interpolation.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Braces%20and%20Operators/Interpolation.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Braces%20and%20Operators/Interpolation.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Braces%20and%20Operators/Interpolation.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -502,10 +502,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
         </ul>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Braces%20and%20Operators/Maps%20and%20Structs/Maps.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Braces%20and%20Operators/Maps%20and%20Structs/Maps.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Braces%20and%20Operators/Maps%20and%20Structs/Maps.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Braces%20and%20Operators/Maps%20and%20Structs/Maps.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -519,10 +519,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
           <li><code>}</code></li>
         </ul></td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Braces%20and%20Operators/Maps%20and%20Structs/Structs.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Braces%20and%20Operators/Maps%20and%20Structs/Structs.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Braces%20and%20Operators/Maps%20and%20Structs/Structs.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Braces%20and%20Operators/Maps%20and%20Structs/Structs.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -543,10 +543,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
         </ul>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Braces%20and%20Operators/Operation%20Sign.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Braces%20and%20Operators/Operation%20Sign.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Braces%20and%20Operators/Operation%20Sign.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Braces%20and%20Operators/Operation%20Sign.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -560,10 +560,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
         </ul>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Braces%20and%20Operators/Parentheses.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Braces%20and%20Operators/Parentheses.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Braces%20and%20Operators/Parentheses.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Braces%20and%20Operators/Parentheses.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -572,10 +572,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
       <td></td>
       <td><code>;</code></td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Braces%20and%20Operators/Semicolon.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Braces%20and%20Operators/Semicolon.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Braces%20and%20Operators/Semicolon.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Braces%20and%20Operators/Semicolon.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -584,10 +584,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
       <td></td>
       <td><code>inspect</code></td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Calls/Function.png?raw=true"/>*Only the Italic attribute
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Calls/Function.png?raw=true"/>*Only the Italic attribute
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Calls/Function.png?raw=true"/>*Only the Italic attribute
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Calls/Function.png?raw=true"/>*Only the Italic attribute
       </td>
     </tr>
     <tr>
@@ -596,10 +596,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
       <td></td>
       <td><code>inspect</code></td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Calls/Macro.png?raw=true"/>*Only the Bold and Italic attributes
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Calls/Macro.png?raw=true"/>*Only the Bold and Italic attributes
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Calls/Macro.png?raw=true"/>*Only the Bold and Italic attributes
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Calls/Macro.png?raw=true"/>*Only the Bold and Italic attributes
       </td>
     </tr>
     <tr>
@@ -625,10 +625,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
         <ul>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Calls/Predefined.png?raw=true"/>*Only the Foreground attribute
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Calls/Predefined.png?raw=true"/>*Only the Foreground attribute
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Calls/Predefined.png?raw=true"/>*Only the Foreground attribute
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Calls/Predefined.png?raw=true"/>*Only the Foreground attribute
       </td>
     </tr>
     <tr>
@@ -637,10 +637,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
       <td></td>
       <td><code># Numbers</code></td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Comment.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Comment.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Comment.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Comment.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -649,10 +649,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
       <td></td>
       <td><code>end</code></td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Keywords.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Keywords.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Keywords.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Keywords.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -661,10 +661,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
       <td></td>
       <td><code>@custom_attr</code></td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Module%20Attributes.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Module%20Attributes.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Module%20Attributes.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Module%20Attributes.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -673,10 +673,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
       <td></td>
       <td><code>@doc</code></td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Module%20Attributes/Documentation.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Module%20Attributes/Documentation.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Module%20Attributes/Documentation.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Module%20Attributes/Documentation.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -685,10 +685,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
       <td>Text</td>
       <td><code>Simple module docstring</code></td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Module%20Attributes/Documentation/Text.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Module%20Attributes/Documentation/Text.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Module%20Attributes/Documentation/Text.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Module%20Attributes/Documentation/Text.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -697,10 +697,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
       <td>Callback</td>
       <td><code>func</code></td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Module%20Attributes/Types/Callback.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Module%20Attributes/Types/Callback.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Module%20Attributes/Types/Callback.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Module%20Attributes/Types/Callback.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -709,10 +709,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
       <td>Specification</td>
       <td><code>func</code></td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Module%20Attributes/Types/Specification.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Module%20Attributes/Types/Specification.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Module%20Attributes/Types/Specification.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Module%20Attributes/Types/Specification.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -721,10 +721,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
       <td>Type</td>
       <td><code>parameterized</code></td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Module%20Attributes/Types/Type.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Module%20Attributes/Types/Type.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Module%20Attributes/Types/Type.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Module%20Attributes/Types/Type.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -733,10 +733,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
       <td>Type Parameter</td>
       <td><code>type_parameter</code></td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Module%20Attributes/Types/Type%20Parameter.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Module%20Attributes/Types/Type%20Parameter.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Module%20Attributes/Types/Type%20Parameter.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Module%20Attributes/Types/Type%20Parameter.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -751,10 +751,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
         </ul>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Numbers/Base%20Prefix/Non-Decimal.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Numbers/Base%20Prefix/Non-Decimal.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Numbers/Base%20Prefix/Non-Decimal.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Numbers/Base%20Prefix/Non-Decimal.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -768,10 +768,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
         </ul>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Numbers/Base%20Prefix/Obsolete%20Non-Decimal.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Numbers/Base%20Prefix/Obsolete%20Non-Decimal.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Numbers/Base%20Prefix/Obsolete%20Non-Decimal.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Numbers/Base%20Prefix/Obsolete%20Non-Decimal.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -786,10 +786,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
         </ul>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Numbers/Decimal%20Exponent%2C%20Mark%2C%20and%20Separator.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Numbers/Decimal%20Exponent%2C%20Mark%2C%20and%20Separator.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Numbers/Decimal%20Exponent%2C%20Mark%2C%20and%20Separator.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Numbers/Decimal%20Exponent%2C%20Mark%2C%20and%20Separator.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -805,10 +805,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
         </ul>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Numbers/Digits/Invalid.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Numbers/Digits/Invalid.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Numbers/Digits/Invalid.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Numbers/Digits/Invalid.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -824,10 +824,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
         </ul>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Numbers/Digits/Valid.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Numbers/Digits/Valid.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Numbers/Digits/Valid.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Numbers/Digits/Valid.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -838,10 +838,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
         <code>'This is a list'</code>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Textual/Character%20List.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Textual/Character%20List.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Textual/Character%20List.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Textual/Character%20List.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -852,10 +852,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
         <code>\x{12}</code>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Textual/Escape%20Sequence.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Textual/Escape%20Sequence.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Textual/Escape%20Sequence.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Textual/Escape%20Sequence.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -871,10 +871,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
         </ul>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Textual/Sigil.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Textual/Sigil.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Textual/Sigil.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Textual/Sigil.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -885,10 +885,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
         <code>"Hello world"</code>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Textual/String.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Textual/String.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Textual/String.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Textual/String.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -899,10 +899,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
         <code>_</code>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Variables/Ignored.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Variables/Ignored.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Variables/Ignored.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Variables/Ignored.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -917,10 +917,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
 
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Variables/Parameter.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Variables/Parameter.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Variables/Parameter.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Variables/Parameter.png?raw=true"/>
       </td>
     </tr>
     <tr>
@@ -931,10 +931,10 @@ Syntax highlighting of lexer tokens and semantic annotating of parser elements c
         <code>pid</code>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/default/Variables/Variable.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/default/Variables/Variable.png?raw=true"/>
       </td>
       <td>
-        <img src="screenshots/preferences/editor/colors_and_fonts/darcula/Variables/Variable.png?raw=true"/>
+        <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/preferences/editor/colors_and_fonts/darcula/Variables/Variable.png?raw=true"/>
       </td>
     </tr>
   </tbody>
@@ -1638,11 +1638,11 @@ The icons serve as convenient shortcuts for managing breakpoints. Clicking an ic
 
 | Status                 | Icon                                                                                                                                | Description                                                                                   |
 |------------------------|-------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|
-| Enabled                | <img alt="Red dot" src="screenshots/debugger/breakpoints/Enabled.png?raw=true"/>                                                    | Indicates the debugger will stop at this line when the breakpoint is hit.                     |
-| Disabled               | <img alt="Red dot with green dot in center" src="screenshots/debugger/breakpoints/Disabled.png?raw=true"/>                          | Indicates that nothing happens when the breakpoint is hit.                                    |
-| Conditionally Disabled | <img alt="Red dot with green dot in top-left corner" src="screenshots/debugger/breakpoints/Conditionally%20Disabled.png?raw=true"/> | This state is assigned to breakpoints when they depend on another breakpoint to be activated. |
+| Enabled                | <img alt="Red dot" src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/breakpoints/Enabled.png?raw=true"/>                                                    | Indicates the debugger will stop at this line when the breakpoint is hit.                     |
+| Disabled               | <img alt="Red dot with green dot in center" src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/breakpoints/Disabled.png?raw=true"/>                          | Indicates that nothing happens when the breakpoint is hit.                                    |
+| Conditionally Disabled | <img alt="Red dot with green dot in top-left corner" src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/breakpoints/Conditionally%20Disabled.png?raw=true"/> | This state is assigned to breakpoints when they depend on another breakpoint to be activated. |
 
-When the button <img alt="Red dot surrounded by crossed-out circle" src="screenshots/debugger/breakpoints/Mute.png?raw=true"/> is pressed in the toolbar of the Debug tool window, all the breakpoints in a project are muted, and their icons become grey: <img alt="Grey dot" src="screenshots/debugger/breakpoints/Muted.png?raw=true"/>.
+When the button <img alt="Red dot surrounded by crossed-out circle" src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/breakpoints/Mute.png?raw=true"/> is pressed in the toolbar of the Debug tool window, all the breakpoints in a project are muted, and their icons become grey: <img alt="Grey dot" src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/breakpoints/Muted.png?raw=true"/>.
 
 ##### Accessing Breakpoint Properties
 
@@ -1652,7 +1652,7 @@ To view the list of all breakpoints and their properties, do one of the followin
 
 * Run > View Breakpoints
 * `Shift+Cmd+F8`
-* Click the <img alt="Two red dots layered vertically on top of each other with smaller grey rings to right of the red dots" src="screenshots/debugger/breakpoints/All.gif?raw=true"/>
+* Click the <img alt="Two red dots layered vertically on top of each other with smaller grey rings to right of the red dots" src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/breakpoints/All.gif?raw=true"/>
 * Breakpoints are visible in the Favorites tool window.
 
 ###### Viewing a single breakpoint
@@ -1660,7 +1660,7 @@ To view the list of all breakpoints and their properties, do one of the followin
 To view properties of a single breakpoint
 
 * Right-Click a breakpoint icon in the left gutter of the editor.
-  <img src="screenshots/debugger/breakpoints/Properties.png?raw=true"/>
+  <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/breakpoints/Properties.png?raw=true"/>
 
 ##### Configuring Breakpoints
 
@@ -1717,7 +1717,7 @@ Line breakpoints can be set on executable lines. Comments, declarations and empt
 
 ##### Disabling Line Breakpoints
 
-When you temporarily disable or enable a breakpoint, its icon changes from <img src="screenshots/debugger/breakpoints/Enabled.png?raw=true"/> to <img src="screenshots/debugger/breakpoints/Disabled.png?raw=true"/> and vice versa.
+When you temporarily disable or enable a breakpoint, its icon changes from <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/breakpoints/Enabled.png?raw=true"/> to <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/breakpoints/Disabled.png?raw=true"/> and vice versa.
 
 1. Place the caret at the desired line with a breakpoint.
 2. Do one of the following:
@@ -1737,7 +1737,7 @@ Do one of the following:
 
 1. Select the run/debug configuration to execute
 2. Do one of the following
-   * Click <img alt="Bug" src="screenshots/debugger/Debug.png?raw=true"/> on the toolbar
+   * Click <img alt="Bug" src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/Debug.png?raw=true"/> on the toolbar
    * Run > Debug
    * `Ctrl+D`
 
@@ -1769,7 +1769,7 @@ It takes awhile, once the debugged process is started to configure the [debugger
 ##### Processes
 
 <figure>
-  <img src="screenshots/debugger/Processes.png?raw=true"/>
+  <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/Processes.png?raw=true"/>
   <br/>
   <figcaption>
     The "Thread" drop-down lists the current processes in the local
@@ -1781,7 +1781,7 @@ It takes awhile, once the debugged process is started to configure the [debugger
 ##### Frames
 
 <figure>
-  <img src="screenshots/debugger/Frames.png?raw=true"/>
+  <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/Frames.png?raw=true"/>
   <br/>
   <figcaption>
     The Frames for the current process can be navigated up and down
@@ -1797,7 +1797,7 @@ It takes awhile, once the debugged process is started to configure the [debugger
 When changing frames or jumping to definitions, you can lose track of where the debugger is paused.  To get back to the current execution point, do one of the following:
 1. Run > Show Execution Point.
 2. `Alt+F10`
-3. Click <img src="screenshots/debugger/Show%20Execution%20Point.png?raw=true"/> on the stepping toolbar of the Debug tool window.
+3. Click <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/Show%20Execution%20Point.png?raw=true"/> on the stepping toolbar of the Debug tool window.
 
 ##### Variables
 
@@ -1871,10 +1871,10 @@ Errors in the code will report back as a `result` tuple with an `:EXIT` tag.  Th
 
 | Action               | Icon                                                                    | Shortcut   | Description                                                                                                                                                                                                                                                                                  |
 |----------------------|-------------------------------------------------------------------------|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Show Execution Point | <img src="screenshots/debugger/Show%20Execution%20Point.png?raw=true"/> | `Alt+F10`  | Click this button to highlight the current execution point in the editor and show the corresponding stack frame in the Frames pane.                                                                                                                                                          |
-| Step Over            | <img src="screenshots/debugger/stepping/Step%20Over.png?raw=true"/>     | `F8`       | Click this button to execute the program until the next line in the current function or file, skipping the function referenced at the current execution point (if any). If the current line is the last one in the function, execution steps to the line executed right after this function. |
-| Step Into            | <img src="screenshots/debugger/stepping/Step%20Into.png?raw=true"/>     | `F7`       | Click this button to have the debugger step into the function called at the current execution point.                                                                                                                                                                                         |
-| Step Out             | <img src="screenshots/debugger/stepping/Step%20Out.png?raw=true"/>      | `Shift+F8` | Click this button to have the debugger step out of the current function, to the line executed right after it.                                                                                                                                                                                |
+| Show Execution Point | <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/Show%20Execution%20Point.png?raw=true"/> | `Alt+F10`  | Click this button to highlight the current execution point in the editor and show the corresponding stack frame in the Frames pane.                                                                                                                                                          |
+| Step Over            | <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/stepping/Step%20Over.png?raw=true"/>     | `F8`       | Click this button to execute the program until the next line in the current function or file, skipping the function referenced at the current execution point (if any). If the current line is the last one in the function, execution steps to the line executed right after this function. |
+| Step Into            | <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/stepping/Step%20Into.png?raw=true"/>     | `F7`       | Click this button to have the debugger step into the function called at the current execution point.                                                                                                                                                                                         |
+| Step Out             | <img src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/stepping/Step%20Out.png?raw=true"/>      | `Shift+F8` | Click this button to have the debugger step out of the current function, to the line executed right after it.                                                                                                                                                                                |
 
 ### Delimiters
 
