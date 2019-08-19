@@ -1574,7 +1574,7 @@ By default, the debugger will scan all the [load paths](https://hexdocs.pm/mix/M
 1. Preferences > Build, Execution, Deployment > Debugger > Stepping
 2. Scroll to Elixir
 
-![Do Not Step Into The Modules](screenshots/debugger/excluding_modules/Do%20Not%20Step%20Into%20The%20Modules.png?raw=true)
+![Do Not Step Into The Modules](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/excluding_modules/Do%20Not%20Step%20Into%20The%20Modules.png?raw=true)
 
 You can customize these module patterns as an application setting.
 
@@ -1585,7 +1585,7 @@ You can customize these module patterns as an application setting.
 3. Click the Checkbox next to the pattern you want to disable
 4. Click Apply to save or OK to save and close Preferences
 
-![Disable](screenshots/debugger/excluding_modules/Disable.png)
+![Disable](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/excluding_modules/Disable.png)
 
 ###### Editing Existing Module Patterns
 
@@ -1594,7 +1594,7 @@ You can customize these module patterns as an application setting.
 3. Click the pattern text box
 4. Click Apply to save or OK to save and close Preferences
 
-![Edit](screenshots/debugger/excluding_modules/Edit.png?raw=true)
+![Edit](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/excluding_modules/Edit.png?raw=true)
 
 ###### Removing Existing Module Patterns
 
@@ -1604,9 +1604,9 @@ You can customize these module patterns as an application setting.
 4. Click the "-" Remove button.
 5. Click Apply to save or OK to save and close Preferences
 
-![Remove](screenshots/debugger/excluding_modules/Remove.png?raw=true)
+![Remove](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/excluding_modules/Remove.png?raw=true)
 
-![Removed](screenshots/debugger/excluding_modules/Removed.png?raw=true)
+![Removed](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/excluding_modules/Removed.png?raw=true)
 
 ###### Adding New Module Patterns
 
@@ -1616,9 +1616,9 @@ You can customize these module patterns as an application setting.
 4. Click the default "*" pattern to edit it
 5. Click Apply to save or OK to save and close Preferences
 
-![Add](screenshots/debugger/excluding_modules/Add.png?raw=true)
+![Add](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/excluding_modules/Add.png?raw=true)
 
-![Added](screenshots/debugger/excluding_modules/Added.png?raw=true)
+![Added](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/excluding_modules/Added.png?raw=true)
 
 ##### Environment Variables
 
@@ -1683,11 +1683,11 @@ A line breakpoint is a breakpoint assigned to a specific line in the source code
 
 Line breakpoints can be set on executable lines. Comments, declarations and empty lines are not valid locations for the line breakpoints.  Line break points can be set in `.ex` and `.eex` files.
 
-![ex](screenshots/debugger/breakpoints/creating/ex.png?raw=true)
+![ex](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/breakpoints/creating/ex.png?raw=true)
 
 `.eex` line breaks will only work on Elixir code that is used in Phoenix view modules.
 
-![eex](screenshots/debugger/breakpoints/creating/eex.png?raw=true)
+![eex](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/breakpoints/creating/eex.png?raw=true)
 
 `.eex` breakpoints only work if a `.beam` file using the template's relative can be found.  **This means that the Phoenix view module `.beam` file must exist in `_build` prior to setting a breakpoint.  Run the Run Configuration once, before debugging to complete the build if setting a breakpoint does not work.**
 
@@ -1753,16 +1753,16 @@ It takes awhile, once the debugged process is started to configure the [debugger
 
 1. The debugged process will wait for the debugger to attach
 
-   ![Waiting for debugger to attach.png](screenshots/debugger/starting/Waiting%20for%20debugger%20to%20attach.png?raw=true)
+   ![Waiting for debugger to attach.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/starting/Waiting%20for%20debugger%20to%20attach.png?raw=true)
 2. Breakpoints will be set
 3. The debugger will mark modules to be [interpreted](http://erlang.org/doc/man/int.html#ni-1)
    1. The [code paths](http://erlang.org/doc/man/code.html#get_path-0) will be scanned for `.beam` files
       * Code paths from the Elixir SDK will be skipped
-        ![Skipped.png](screenshots/debugger/starting/Skipped.png?raw=true)
+        ![Skipped.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/starting/Skipped.png?raw=true)
       * `.beam` files will be interpreted unless they match the Module Filter Pattern
-        ![Completed.png](screenshots/debugger/starting/Completed.png?raw=true)
+        ![Completed.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/starting/Completed.png?raw=true)
 4. The debugger [attaches](http://erlang.org/doc/man/int.html#auto_attach-2) (so it can receive breakpoint events) and allows the debugged process to continue.
-   ![Attached.png](screenshots/debugger/starting/Attached.png?raw=true)
+   ![Attached.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/starting/Attached.png?raw=true)
 
 #### Examining Suspended Program
 
@@ -1801,51 +1801,51 @@ When changing frames or jumping to definitions, you can lose track of where the 
 
 ##### Variables
 
-![Binary.png](screenshots/debugger/variables/Binary.png?raw=true)
+![Binary.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/variables/Binary.png?raw=true)
 
 Binaries show each byte at the byte's offset.
 
-![Bitstring.png](screenshots/debugger/variables/Bitstring.png?raw=true)
+![Bitstring.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/variables/Bitstring.png?raw=true)
 
 Bitstrings show each byte with any partial byte annotated with its bitwidth.
 
-![Boolean.png](screenshots/debugger/variables/Boolean.png?raw=true)
+![Boolean.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/variables/Boolean.png?raw=true)
 
 Boolean variables are rendered as their value.
 
-![Charlist.png](screenshots/debugger/variables/Charlist.png?raw=true)
+![Charlist.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/variables/Charlist.png?raw=true)
 
 Charlists show the integer values because they're treated as lists
 
-![Functions.png](screenshots/debugger/variables/Functions.png?raw=true)
+![Functions.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/variables/Functions.png?raw=true)
 
 Functions don't have literal representation, so the inspect form starting with `#Fun<...>` is shown
 
-![Lists.png](screenshots/debugger/variables/Lists.png?raw=true)
+![Lists.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/variables/Lists.png?raw=true)
 
 Lists render differently based on whether the list is improper or not.  Improper lists show the head and tail while proper lists show their element by offset.
 
-![Maps.png](screenshots/debugger/variables/Maps.png?raw=true)
+![Maps.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/variables/Maps.png?raw=true)
 
 Maps render differently based on the key type.  If the map uses all `atom` keys, the key will equal the value in the nested children while non-atom keys are shown as entries at a specific offset with the key and value.   This is done, so that complex keys that have subterms can be expanded or collapsed, which is not possible for the simpler atom rendering.
 
-![Numbers.png](screenshots/debugger/variables/Numbers.png?raw=true)
+![Numbers.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/variables/Numbers.png?raw=true)
 
 Floats and integers are rendered as literals.
 
-![Pid.png](screenshots/debugger/variables/Pid.png?raw=true)
+![Pid.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/variables/Pid.png?raw=true)
 
 Pids are broken up into their hidden `node, `id`, and `serial`.
 
-![String.png](screenshots/debugger/variables/String.png?raw=true)
+![String.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/variables/String.png?raw=true)
 
 Strings show their literal value and unicode is fully supported.
 
-![Tuple.png](screenshots/debugger/variables/Tuple.png?raw=true)
+![Tuple.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/variables/Tuple.png?raw=true)
 
 Tuples show their elements at their offsets.
 
-![Rebound.png](screenshots/debugger/variables/Rebound.png?raw=true)
+![Rebound.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/variables/Rebound.png?raw=true)
 
 While Elixir allows rebinding variable names, Erlang does not, so when viewed in the Variables pane, rebound variables will have an `@VERSION` after their name indicating which rebinding of a the variable is.
 
@@ -1853,17 +1853,17 @@ While Elixir allows rebinding variable names, Erlang does not, so when viewed in
 
 When stopped at a breakpoint, you can use the Evaluate button (it looks like a simple pocket calculator) to open an editor to type code to be executed in the current stack frame.
 
-![Evaluate.png](screenshots/debugger/Evaluate.png?raw=true)
+![Evaluate.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/Evaluate.png?raw=true)
 
 The evaluator supports the full syntax.
 
-![Result.png](screenshots/debugger/evaluate/Result.png)
+![Result.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/evaluate/Result.png)
 
 The result of evaluating the code with be shown as the value of `result` below the entered "Expression".
 
-![Exception.png](screenshots/debugger/evaluate/Exception.png?raw=true)
+![Exception.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/evaluate/Exception.png?raw=true)
 
-![Typo.png](screenshots/debugger/evaluate/Typo.png?raw=true)
+![Typo.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/debugger/evaluate/Typo.png?raw=true)
 
 Errors in the code will report back as a `result` tuple with an `:EXIT` tag.  This reflects that the error has crashed the process that was evaluating the code.  Thankfully, due to how how the interpreter is written, this does not lose the current stack frame and stepping or other evaluation can continue.
 
@@ -1950,11 +1950,11 @@ See [JetBrains Documentation](https://www.jetbrains.com/help/idea/template-data-
 
 #### Build Messages
 
-![Source](screenshots/features/building/messages/errors_and_warnings/Source.png?raw=true)
+![Source](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/building/messages/errors_and_warnings/Source.png?raw=true)
 
 If a file has errors and warnings, they are group together in Build Messages under that file.
 
-![Errors and Warnings](screenshots/features/building/messages/errors_and_warnings/Errors%20and%20Warnings.png)
+![Errors and Warnings](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/building/messages/errors_and_warnings/Errors%20and%20Warnings.png)
 
 ##### Jump To Source
 
@@ -1966,7 +1966,7 @@ You can jump to errors and warnings in the Build Messages
    1. Right-Click the error or warning
    2. Select Jump to Source from the context menu
 
-      ![Jump to Source](screenshots/features/building/messages/Jump%20to%20Source.png?raw=true)
+      ![Jump to Source](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/building/messages/Jump%20to%20Source.png?raw=true)
 
    OR
 
@@ -1975,27 +1975,27 @@ You can jump to errors and warnings in the Build Messages
 
 You can also turn on Autoscroll to Source, which will Jump To Source whenever you Click or select an error or warning.
 
-![Autoscroll to Source](screenshots/features/building/messages/Autoscroll%20to%20Source.png?raw=true)
+![Autoscroll to Source](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/building/messages/Autoscroll%20to%20Source.png?raw=true)
 
 ##### Warnings as Errors
 
-![Setting](screenshots/features/building/messages/warnings_as_errors/Setting.png?raw=true)
+![Setting](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/building/messages/warnings_as_errors/Setting.png?raw=true)
 
 If you enable Warnings as Errors in the settings, then the Warnings will be treated as Errors by `elixirc` and `mix` and the Build Messages will show the Warnings as Errors.
 
-![Messages](screenshots/features/building/messages/warnings_as_errors/Messages.png?raw=true)
+![Messages](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/building/messages/warnings_as_errors/Messages.png?raw=true)
 
 If only warnings remain in the source.
 
-![Source](screenshots/features/building/messages/warnings_as_errors/warnings_only/Source.png?raw=true)
+![Source](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/building/messages/warnings_as_errors/warnings_only/Source.png?raw=true)
 
 With Warnings as Errors On, all the Warnings will appear as Errors and still fail the build
 
-![Errors](screenshots/features/building/messages/warnings_as_errors/warnings_only/Errors.png?raw=true)
+![Errors](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/building/messages/warnings_as_errors/warnings_only/Errors.png?raw=true)
 
 With Warnings as Errors Off, the Warnings will appear as Warnings and the build will succeed
 
-![Warnings](screenshots/features/building/messages/warnings_as_errors/warnings_only/Warnings.png?raw=true)
+![Warnings](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/building/messages/warnings_as_errors/warnings_only/Warnings.png?raw=true)
 
 #### Individual File
 
@@ -2009,7 +2009,7 @@ With Warnings as Errors Off, the Warnings will appear as Warnings and the build 
 
 #### Project
 
-![Project](screenshots/features/building/Project.png?raw=true)
+![Project](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/building/Project.png?raw=true)
 
 1. Build > Build Project
 2. Build results will be shown
@@ -2349,7 +2349,7 @@ rescue
 3. Click +
 4. Select "Distillery Release CLI"
 
-   ![Add New Distillery Release CLI](screenshots/features/run_debug_configurations/distillery_release_cli/Add%20New.png)
+   ![Add New Distillery Release CLI](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/distillery_release_cli/Add%20New.png)
 5. Fill in the "Release CLI Path" with the full path to the `_build/ENV/rel/NAME/bin/NAME` path produed by `mix release` above.
 6. Fill in the "Release CLI arguments".
    * `console` runs a shell with the release loaded similar to `iex -S mix`.
@@ -2430,7 +2430,7 @@ Although it is exceedingly rare, as most Elixir projects use `mix`, it is suppor
 2. Click +
 3. Select "Elixir"
 
-   ![Add New Elixir](screenshots/features/run_debug_configurations/elixir/Add%20New.png?raw=true "Add New Elixir Run Configuration")
+   ![Add New Elixir](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/elixir/Add%20New.png?raw=true "Add New Elixir Run Configuration")
 4. Fill in the "`elixir` arguments".
 5. (Optionally) fill in "`erl` arguments" with arguments to `erl` before it runs `elixir`.
 6. Fill in the "Working directory"
@@ -2445,7 +2445,7 @@ With the Run Configuration defined, you can either Run or Debug `elixir`
 
 1. Click the Run arrow in the Toolbar to run `elixir`.
 
-   ![Run](screenshots/features/run_debug_configurations/elixir/running/Toolbar%20Button.png?raw=true "Run Elixir Run Configuration")
+   ![Run](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/elixir/running/Toolbar%20Button.png?raw=true "Run Elixir Run Configuration")
 2. The Run pane will open, showing the results of `elixir`.
 
 ##### Debugging
@@ -2470,7 +2470,7 @@ With the Run Configuration defined, you can either Run or Debug `elixir`
 2. Click +
 3. Select "IEx"
 
-   ![Elixir Drop inside round-bottom flask](screenshots/features/run_debug_configurations/iex/Add%20New.png "Add New IEx Configuration")
+   ![Elixir Drop inside round-bottom flask](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/iex/Add%20New.png "Add New IEx Configuration")
 4. (Optionally) fill in "`iex` arguments" with arguments to `iex`.
 5. (Optionally) full in "`erl` arguments" with arguments to `erl` before it runs `iex`.
 6. Fill in the "Working directory"
@@ -2553,7 +2553,7 @@ If you want to run `iex` in the context of the project, you need to run `iex -S 
 2. Click +
 3. Select "IEx Mix"
 
-   ![The Mix Icon with "&gt;" to indicate the IEX prompt](screenshots/features/run_debug_configurations/iex/mix/Add%20New.png?raw=true)
+   ![The Mix Icon with "&gt;" to indicate the IEX prompt](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/iex/mix/Add%20New.png?raw=true)
 4. (Optionally) fill in "`mix` arguments", such as `phx.server` if you want to launch [Phoenix](https://github.com/phoenixframework/phoenix) inside of `iex`.
 5. (Optionally) fill in "`iex` arguments" with arguments to `iex` before `-S mix`.
 6. (Optionally) full in "`erl` arguments" with arguments to `erl` before it runs `iex`.
@@ -2963,7 +2963,7 @@ The `Atom`/`AtU8` tab shows a table with the columns
 | Byte Count | The byte count for the atom's bytes                                                                          | Raw     |
 | Characters | From encoding the bytes as LATIN-1 for `Atom` chunk or UTF-8 for `AtU8` chunk                                | Derived |
 
-![AtU8 Table](screenshots/features/beam_files/beam_chunks/atu8/tab/Table.png?raw=true)
+![AtU8 Table](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/atu8/tab/Table.png?raw=true)
 
 ##### `Attr`
 
@@ -2984,7 +2984,7 @@ The `Attr` tab shows a table with the columns
 | Key    | Attribute name                                                                                                   | Raw    |
 | Value  | Attribute value. **Note: The value always appears as a list as read from the binary format.  I don't know why.** | Raw    |
 
-![Attr Table](screenshots/features/beam_files/beam_chunks/attr/tab/Table.png?raw=true)
+![Attr Table](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/attr/tab/Table.png?raw=true)
 
 ##### `CInf`
 
@@ -3003,7 +3003,7 @@ The `CInf` tab shows a table with the columns
 | Key    | Option name     | Raw    |
 | Value  | Inspected value | Raw    |
 
-![CInf Table](screenshots/features/beam_files/beam_chunks/cinf/tab/Table.png?raw=true)
+![CInf Table](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/cinf/tab/Table.png?raw=true)
 
 ##### `Code`
 
@@ -3017,7 +3017,7 @@ It is encoded in [BEAM Compact Term Encoding](http://beam-wisdoms.clau.se/en/lat
 
 The `Code` tab shows a read-only editor with one byte code operation on each line.  For ease of reading, operations are grouped by function and then label block with indentation indicating scope.
 
-![Code Chunk Read-Only Editor](screenshots/features/beam_files/beam_chunks/code/tab/Editor.png?raw=true)
+![Code Chunk Read-Only Editor](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/code/tab/Editor.png?raw=true)
 
 By default as many references to other chunks and references to other parts of `Code` chunk are inlined to ease understanding.  If you want to see the raw byte code operations, you can turn off the various inliners.
 
@@ -3156,35 +3156,35 @@ The `Dbgi` tab appearance varies based on whether it was created with Erlang or 
 
 The `Dbgi` tab show the single value map entries: `:file`, `:line`, and `:module`.
 
-![Singletons](screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/Singletons.png?raw=true)
+![Singletons](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/Singletons.png?raw=true)
 
 For the multi-value keys: `:attributes`, `:compile_opts`, and `:definitions`, there are individual tabs.
 
-![Multivalue Tabs](screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/Multivalue%20Tabs.png?raw=true)
+![Multivalue Tabs](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/Multivalue%20Tabs.png?raw=true)
 
 ######## Attributes
 
 The Attributes tab has the same format as the `Attr`s chunk.
 
-![Dbgi Attributes Table](screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/attributes/Table.png?raw=true)
+![Dbgi Attributes Table](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/attributes/Table.png?raw=true)
 
 ######## Compile Options
 
 The Compile Options tab is usually empty, much like the `CInf` `options` key for Erlang.
 
-![Table](screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/compile_options/Table.png?raw=true)
+![Table](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/compile_options/Table.png?raw=true)
 
 ######## Definitions
 
 The Definitions tab is split between a tree of Module, Function/Arity and clauses.
 
-![Tree](screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/definitions/Tree.png?raw=true)
+![Tree](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/definitions/Tree.png?raw=true)
 
 Clicking on a clause will show only that clause, but clicking on a higher level in the tree will show all clauses in the function or the entire Module.
 
-![Clause](screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/definitions/Clause.png?raw=true)
-![Function](screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/definitions/Function.png?raw=true)
-![Module](screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/definitions/Module.png?raw=true)
+![Clause](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/definitions/Clause.png?raw=true)
+![Function](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/definitions/Function.png?raw=true)
+![Module](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/definitions/Module.png?raw=true)
 
 The AST stored in the `definitions` tab and the process of converting it back to code is not format preserves, so it will not look precisely like the source code as the AST has undergone some macro expansion before its put in the `Dbgi` chunk.  *As common idioms are understood, reversals will be add to the renderer.*
 
@@ -3192,37 +3192,37 @@ The AST stored in the `definitions` tab and the process of converting it back to
 
 The Type Specifications tab is split between a tree of the Module, Module Attribute, and type specifications.
 
-![Tree.png](screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/type_specifications/Tree.png?raw=true)
+![Tree.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/type_specifications/Tree.png?raw=true)
 
 Clicking on a type specification will show only that type specification, but clicking on a higher in the tree will show all type specifications for the same module attribute or the entire Module.
 
-![Callback.png](screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/type_specifications/Callback.png?raw=true)
-![Callbacks.png](screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/type_specifications/Callbacks.png?raw=true)
-![Optional Callback.png](screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/type_specifications/Optional%20Callback.png?raw=true)
-![Optional Callbacks.png](screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/type_specifications/Optional%20Callbacks.png?raw=true)
-![Spec.png](screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/type_specifications/Spec.png?raw=true)
-![Specs.png](screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/type_specifications/Specs.png?raw=true)
-![Type.png](screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/type_specifications/Type.png?raw=true)
-![Types.png](screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/type_specifications/Types.png?raw=true)
-![Module.png](screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/type_specifications/Module.png?raw=true)
+![Callback.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/type_specifications/Callback.png?raw=true)
+![Callbacks.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/type_specifications/Callbacks.png?raw=true)
+![Optional Callback.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/type_specifications/Optional%20Callback.png?raw=true)
+![Optional Callbacks.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/type_specifications/Optional%20Callbacks.png?raw=true)
+![Spec.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/type_specifications/Spec.png?raw=true)
+![Specs.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/type_specifications/Specs.png?raw=true)
+![Type.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/type_specifications/Type.png?raw=true)
+![Types.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/type_specifications/Types.png?raw=true)
+![Module.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/dbgi/tab/elixir_erl/type_specifications/Module.png?raw=true)
 
 ####### Erlang (`:erlang_abstract_code` backend)
 
 The `Dbgi` tab has Abstract Code and Compile Options tabs.
 
-![Dbgi Tabs](screenshots/features/beam_files/beam_chunks/dbgi/tab/erlang_abstract_code/Tabs.png?raw=true)
+![Dbgi Tabs](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/dbgi/tab/erlang_abstract_code/Tabs.png?raw=true)
 
 ######## Abstract Code
 
 The Abstract Code tab is split between a tree of Attributes, Functions, Function/Arity, and clauses.
 
-![Tree](screenshots/features/beam_files/beam_chunks/dbgi/tab/erlang_abstract_code/abstract_code/Tree.png?raw=true)
+![Tree](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/dbgi/tab/erlang_abstract_code/abstract_code/Tree.png?raw=true)
 
 Clicking on a clause will show only that clause, but clicking on a higher level in the tree will show all clauses in the function or the entire Module.
 
-![Clause](screenshots/features/beam_files/beam_chunks/dbgi/tab/erlang_abstract_code/abstract_code/functions/Clause.png?raw=true)
-![Function](screenshots/features/beam_files/beam_chunks/dbgi/tab/erlang_abstract_code/abstract_code/functions/Function.png?raw=true)
-![Module](screenshots/features/beam_files/beam_chunks/dbgi/tab/erlang_abstract_code/abstract_code/functions/Module.png?raw=true)
+![Clause](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/dbgi/tab/erlang_abstract_code/abstract_code/functions/Clause.png?raw=true)
+![Function](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/dbgi/tab/erlang_abstract_code/abstract_code/functions/Function.png?raw=true)
+![Module](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/dbgi/tab/erlang_abstract_code/abstract_code/functions/Module.png?raw=true)
 
 The abstract code stored in the `:erlang_abstract_code` backend format is the [Erlang Abstract Format](http://erlang.org/doc/apps/erts/absform.html#id95337).  Instead of converting the Erlang Abstract Format back to Erlang, which would require [IntelliJ Erlang](https://github.com/ignatov/intellij-erlang) to highlight and annotate and for you to be used to reading Erlang, the Erlang Abstract Format is translated back to Elixir. **Using the BEAM Chunk Dbgi viewer can be a way to convert compiled Erlang code to Elixir source automatically.**
 
@@ -3238,8 +3238,8 @@ The `ExDc` chunk is the encoded with `term_to_binary`.  The term format is a ver
 
 Like `Dbgi`, the `ExDc` tab is split between a tree to navigate and an editor to show the decompiled value.
 
-![ExDc Tree](screenshots/features/beam_files/beam_chunks/exdc/tab/Tree.png?raw=true)
-![Function selected in ExDc tree](screenshots/features/beam_files/beam_chunks/exdc/tab/Function.png?raw=true)
+![ExDc Tree](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/exdc/tab/Tree.png?raw=true)
+![Function selected in ExDc tree](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/exdc/tab/Function.png?raw=true)
 
 Click on a node in the tree will show all docs at that level and any descendants.
 
@@ -3273,7 +3273,7 @@ The `ExpT` tab shows a table with the columns
 | Arity      | The arity (argument count) of the function                                                                                                                                              | Raw     |
 | Label      | Label index in the `Code` chunk where the function is defined. This label is usually immediately after the `func_info` operation and before the first pattern match or guard operation. | Raw     |
 
-![ExpT Table](screenshots/features/beam_files/beam_chunks/expt/tab/Table.png?raw=true)
+![ExpT Table](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/expt/tab/Table.png?raw=true)
 
 ##### `ImpT`
 
@@ -3295,7 +3295,7 @@ The `ImpT` tab shows a table with the columns
 | Function Atom Index | Index into the `Atom` or `AtU8` chunk for the functon's name | Raw     |
 | Function Atom       | The atom referened by "Function Atom Index".                 | Derived |
 
-![ImpT Table](screenshots/features/beam_files/beam_chunks/impt/tab/Table.png?raw=true)
+![ImpT Table](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/impt/tab/Table.png?raw=true)
 
 ##### `LitT`
 
@@ -3314,7 +3314,7 @@ The `LitT` tab shows a table with the columns
 | #      | 0-based index used by references in the `Code` chunk.          | Derived |
 | Term   | The equivalent of `raw |&gt; binary_to_term() |&gt; inspect()` | Raw     |
 
-![LitT Table](screenshots/features/beam_files/beam_chunks/litt/tab/Table.png?raw=true)
+![LitT Table](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/litt/tab/Table.png?raw=true)
 
 ##### `Line`
 
@@ -3392,8 +3392,8 @@ This uses the Compact Term Format used for the `Code` chunk.  The format ends up
 
 The `Line` tab has one subtab for each subsection in the tab.  Each subsection has its own table.
 
-![Line References Table](screenshots/features/beam_files/beam_chunks/line/tab/line_references/Table.png?raw=true)
-![File Names TableTable](screenshots/features/beam_files/beam_chunks/line/tab/file_names/Table.png?raw=true)
+![Line References Table](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/line/tab/line_references/Table.png?raw=true)
+![File Names TableTable](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/line/tab/file_names/Table.png?raw=true)
 
 ##### `LocT`
 
@@ -3414,7 +3414,7 @@ The `LocT` tab shows a table with the columns
 | Arity      | The arity (argument count) of the function                                                                                                                                              | Raw     |
 | Label      | Label index in the `Code` chunk where the function is defined. This label is usually immediately after the `func_info` operation and before the first pattern match or guard operation. | Raw     |
 
-![LocT Table](screenshots/features/beam_files/beam_chunks/loct/tab/Table.png?raw=true)
+![LocT Table](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/loct/tab/Table.png?raw=true)
 
 ##### `StrT`
 
@@ -3428,7 +3428,7 @@ Instead of encoding the start and length of each string in the chunk itself, the
 
 ###### Tab
 
-![StrT Pool](screenshots/features/beam_files/beam_chunks/strt/tab/Pool.png?raw=true)
+![StrT Pool](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/strt/tab/Pool.png?raw=true)
 
 #### Decompilation (Text)
 
@@ -4031,10 +4031,10 @@ In IntelliJ Elixir, Go To Related can be used to go to the decompiled version of
    * `Ctrl+Cmd+Up`
 3. Select a "Decompiled BEAM" target from the "Choose Target" context menu
 
-   ![Choose Target.png](screenshots/features/go_to_related/module/Choose%20Target.png?raw=true)
+   ![Choose Target.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/go_to_related/module/Choose%20Target.png?raw=true)
 4. You will be taken to the decompiled module
 
-   ![Decompiled.png](screenshots/features/go_to_related/module/Decompiled.png?raw=true)
+   ![Decompiled.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/go_to_related/module/Decompiled.png?raw=true)
 
 #### Decompiled Call Definition
 
@@ -4044,10 +4044,10 @@ In IntelliJ Elixir, Go To Related can be used to go to the decompiled version of
    * `Ctrl+Cmd+Up`
 3. Select a "Decompiled BEAM" target from the "Choose Target" context menu
 
-   ![Choose Target.png](screenshots/features/go_to_related/call/Choose%20Target.png?raw=true)
+   ![Choose Target.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/go_to_related/call/Choose%20Target.png?raw=true)
 4. You will be taken to the decompiled module
 
-   ![Decompiled.png](screenshots/features/go_to_related/call/Decompiled.png?raw=true)
+   ![Decompiled.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/go_to_related/call/Decompiled.png?raw=true)
 
 
 ### Go To Symbol
@@ -4097,11 +4097,11 @@ Find Usages will open all the found usages in the Find Tool Window (unless you h
 
 If a function has multiple clauses, all clauses for the function will be resolved and used as targets.
 
-![Multiple Clauses.png](screenshots/find_usages/Multiple%20Clauses.png?raw=true)
+![Multiple Clauses.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/find_usages/Multiple%20Clauses.png?raw=true)
 
 You can be sure that all clauses were correctly identified as targets because of the multiple entries in the top "Functions" target grouping.
 
-![Multiple Functions.png](screenshots/find_usages/Multiple%20Functions.png?raw=true)
+![Multiple Functions.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/find_usages/Multiple%20Functions.png?raw=true)
 
 If instead of bringing up the Find Tool Window, you'd like a lookup dialog above the cursor, you can use Show Usages.
 
@@ -4250,7 +4250,7 @@ If you can can't see hidden files, such as `.asdf` in your home directory (`~`),
 
 If your dialog looks like this, click the Show Hidden Files button
 
-![IntelliJ](screenshots/features/sdk/show_hidden_files_and_directories/IntelliJ.png?raw=true)
+![IntelliJ](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/sdk/show_hidden_files_and_directories/IntelliJ.png?raw=true)
 
 If you're using the macOS native File Picker, use the keyboard shortcut ⌘⇧. (Command+Shift+Period).
 
