@@ -81,7 +81,7 @@ If you've already created a `mix` project, you can load it as an Elixir project 
 3. Select "Import project from external model"
 4. Select Mix
 
-   ![File > New Project > From Existing Sources > Import project from external model > Mix](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/project/from_existing_sources/import_project_from_external_model/Mix.png?raw=true "Import Mix Project")
+   ![File > New Project > From Existing Sources > Import project from external model > Mix](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/project/from_existing_sources/import_project_from_external_model/Mix.png?raw=true "Import Mix Project")
 5. Click Next
 6. Select a Project SDK directory by clicking Configure.
 7. The plugin will automatically find the newest version of Elixir installed. (**NOTE: SDK detection only works for
@@ -132,14 +132,14 @@ If you want to create a basic (non-`mix`) Elixir project with a `lib` directory,
 
 1. File > New > Project
 
-   ![File > New > Project](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/project/New.png?raw=true "New Project")
+   ![File > New > Project](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/project/New.png?raw=true "New Project")
 2. Select Elixir from the project type menu on the left
 3. Click Next
 
-   ![File > New > Project > Elixir](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/project/new/Elixir.png?raw=true "New Elixir Project")
+   ![File > New > Project > Elixir](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/project/new/Elixir.png?raw=true "New Elixir Project")
 4. Select a Project SDK directory by clicking Configure.
 
-   ![Project SDK](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/project/SDK.png?raw=true "Project SDK")
+   ![Project SDK](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/project/SDK.png?raw=true "Project SDK")
 4. Select a Project SDK directory by clicking Configure.
 5. The plugin will automatically find the newest version of Elixir installed.
    * macOS / OSX
@@ -155,16 +155,16 @@ If you want to create a basic (non-`mix`) Elixir project with a `lib` directory,
 6. If the automatic detection doesn't find your Elixir SDK or you want to use an older version, manually select select the directory above the `bin` directory containing `elixir`, `elixirc`, `iex`, and `mix`.  If the `bin`, `lib,` or `src` directory is incorrectly selected, it will be corrected to the parent directory.
 7. Click Next after you select SDK name from the Project SDK list.
 8. Change the `Project name` to the name your want for the project
-   ![File > New > Project > Settings](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/project/new/Settings.png?raw=true "New Elixir Project Settings")
+   ![File > New > Project > Settings](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/project/new/Settings.png?raw=true "New Elixir Project Settings")
 9. (Optionally) change the `Project location` if the directory does not match what you want
 10. (Optionally) expand `More Settings` to change the `Module name`, `Content root`, `Module file location`, and/or `Project format`.  The defaults derived from the `Project name` and `Project location` should work for most projects.
 11. Click Finish
 12. Choose whether to open in a New Window or in This Window.
-    ![File > New > Project > Window](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/project/new/Settings.png?raw=true "Open Project in New Window or This Window")
+    ![File > New > Project > Window](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/project/new/Settings.png?raw=true "Open Project in New Window or This Window")
 
 ### Project Structure
 
-![Project View](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/Project%20View.png?raw=true "Project View")
+![Project View](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/Project%20View.png?raw=true "Project View")
 
 * Excluded
   * `_build` (Output from `mix`)
@@ -176,7 +176,7 @@ If you want to create a basic (non-`mix`) Elixir project with a `lib` directory,
 
 ### Project Settings
 
-![Project Settings](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/project_settings/Project.png?raw=true "Project Settings")
+![Project Settings](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/project_settings/Project.png?raw=true "Project Settings")
 
 The Project Settings include
 * Project Name
@@ -186,7 +186,7 @@ The Project Settings include
 
 #### Sources
 
-![Module Settings > Sources](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/project_settings/module/Sources.png?raw=true "Module Sources")
+![Module Settings > Sources](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/project_settings/module/Sources.png?raw=true "Module Sources")
 
 The Module Settings include Marking directories as
 * Excluded
@@ -195,14 +195,14 @@ The Module Settings include Marking directories as
 
 #### Paths
 
-![Module Settings > Paths](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/project_settings/module/Paths.png?raw=true "Module Paths")
+![Module Settings > Paths](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/project_settings/module/Paths.png?raw=true "Module Paths")
 
 Module paths list the output directories when compiling code in the module.  There is a an "Output path" for `dev`
 `MIX_ENV` and "Test output path" for the `test` `MIX_ENV`.
 
 #### Dependencies
 
-![Module Settings > Dependencies](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/project_settings/module/Dependencies.png?raw=true "Module Dependencies")
+![Module Settings > Dependencies](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/project_settings/module/Dependencies.png?raw=true "Module Dependencies")
 
 Module dependencies are currently just the SDK and the sources for the module.  Dependencies in `deps` are not
 automatically detected at this time.
@@ -212,11 +212,11 @@ automatically detected at this time.
 1. Right-click a directory (such as `lib` or `test` in the standard `mix new` layout)
 2. Select New > Elixir File.
 
-   ![New > Elixir File](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/new/Elixir%20File.png?raw=true "New Elixir File")
+   ![New > Elixir File](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/new/Elixir%20File.png?raw=true "New Elixir File")
 3. Enter an Alias for the Module name, such as `MyModule` or `MyNamespace.MyModule`.
 4. Select a Kind of Elixir File to use a different template.
 
-   ![New > Elixir File > Kind](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/new/elixir_file/Kind.png?raw=true "New Elixir File Kind")
+   ![New > Elixir File > Kind](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/new/elixir_file/Kind.png?raw=true "New Elixir File Kind")
 
 #### Empty module
 
@@ -979,7 +979,7 @@ allows the grammar because they contain correctable errors:
 
 Inspections mark sections of code with warnings and errors.  They can be customized from the Preferences > Inspections > Elixir.
 
-![Elixir Inspections](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/inspection/Elixir.png?raw=true "Elixir Inspections")
+![Elixir Inspections](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/inspection/Elixir.png?raw=true "Elixir Inspections")
 
 #### Ambiguous nested calls
 
@@ -1014,7 +1014,7 @@ outer_function first_outer_argument
 ```
 
 <figure>
-  <img alt="Ambiguous nested calls preferences" src="/screenshots/inspection/elixir/ambiguous_nested_calls/preferences.png?raw=true"/>
+  <img alt="Ambiguous nested calls preferences" src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/inspection/elixir/ambiguous_nested_calls/preferences.png?raw=true"/>
   <br/>
   <figcaption>
     Preferences &gt; Inspections &gt; Elixir &gt; Ambiguous nested calls
@@ -1022,7 +1022,7 @@ outer_function first_outer_argument
 </figure>
 
 <figure>
-  <img alt="Ambiguous nested calls error" src="/screenshots/inspection/elixir/ambiguous_nested_calls/error.png?raw=true"/>
+  <img alt="Ambiguous nested calls error" src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/inspection/elixir/ambiguous_nested_calls/error.png?raw=true"/>
   <br/>
   <figcaption>
     Ambiguous nested call inspection marks the error on the comma that causes the ambiguity.
@@ -1030,7 +1030,7 @@ outer_function first_outer_argument
 </figure>
 
 <figure>
-  <img alt="Ambiguous nested calls inspection" src="/screenshots/inspection/elixir/ambiguous_nested_calls/inspection.png?raw=true"/>
+  <img alt="Ambiguous nested calls inspection" src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/inspection/elixir/ambiguous_nested_calls/inspection.png?raw=true"/>
   <br/>
   <figcaption>
     Mousing over the comma marked as an error in red (or over the red square in the right gutter) will show the inspection
@@ -1083,7 +1083,7 @@ function(first_positional, second_positional)
 ```
 
 <figure>
-  <img alt="Ambiguous parentheses preferences" src="/screenshots/inspection/elixir/ambiguous_parentheses/preferences.png?raw=true"/>
+  <img alt="Ambiguous parentheses preferences" src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/inspection/elixir/ambiguous_parentheses/preferences.png?raw=true"/>
   <br/>
   <figcaption>
     Preferences &gt; Inspections &gt; Elixir &gt; Ambiguous parentheses
@@ -1091,7 +1091,7 @@ function(first_positional, second_positional)
 </figure>
 
 <figure>
-  <img alt="Ambiguous parentheses error" src="/screenshots/inspection/elixir/ambiguous_parentheses/error.png?raw=true"/>
+  <img alt="Ambiguous parentheses error" src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/inspection/elixir/ambiguous_parentheses/error.png?raw=true"/>
   <br/>
   <figcaption>
     Ambiguous parentheses inspection marks the error on the parenthetical group surrounded by the parentheses that are
@@ -1100,7 +1100,7 @@ function(first_positional, second_positional)
 </figure>
 
 <figure>
-  <img alt="Ambiguous parentheses" src="/screenshots/inspection/elixir/ambiguous_parentheses/inspection.png?raw=true"/>
+  <img alt="Ambiguous parentheses" src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/inspection/elixir/ambiguous_parentheses/inspection.png?raw=true"/>
   <br/>
   <figcaption>
     Mousing over the parenthetical group marked as an error in red (or over the red square in the right gutter) will
@@ -1155,7 +1155,7 @@ one.(
 ```
 
 <figure>
-  <img alt="Keywords Not At End" src="/screenshots/inspection/elixir/keywords_not_at_end/preferences.png?raw=true"/>
+  <img alt="Keywords Not At End" src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/inspection/elixir/keywords_not_at_end/preferences.png?raw=true"/>
   <br/>
   <figcaption>
     Preferences &gt; Inspections &gt; Elixir &gt; Keywords Not At End
@@ -1163,7 +1163,7 @@ one.(
 </figure>
 
 <figure>
-  <img alt="Keywords Not At End error" src="/screenshots/inspection/elixir/keywords_not_at_end/error.png?raw=true"/>
+  <img alt="Keywords Not At End error" src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/inspection/elixir/keywords_not_at_end/error.png?raw=true"/>
   <br/>
   <figcaption>
     Keywords Not At End inspection marks the error over the keywords that need to be surrounded by parentheses or moved
@@ -1172,7 +1172,7 @@ one.(
 </figure>
 
 <figure>
-  <img alt="Keywords Not At End inspection" src="/screenshots/inspection/elixir/keywords_not_at_end/inspection.png?raw=true"/>
+  <img alt="Keywords Not At End inspection" src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/inspection/elixir/keywords_not_at_end/inspection.png?raw=true"/>
   <br/>
   <figcaption>
     Mousing over the keywords marked as an error in red (or over the red square in the right gutter) will
@@ -1212,7 +1212,7 @@ If a set of parentheses is marked as ambiguous then the space before it can be r
 with Alt+Enter. (Will vary based on keymap.)
 
 <figure>
-  <img alt="Remove spaces before ambiguous parentheses" src="/screenshots/local_quick_fix/Remove%20Spaces%20Before%20Ambiguous%20Parentheses.gif?raw=true"/>
+  <img alt="Remove spaces before ambiguous parentheses" src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/local_quick_fix/Remove%20Spaces%20Before%20Ambiguous%20Parentheses.gif?raw=true"/>
   <br/>
   <figcaption>
     Hitting Alt+Enter on ambiguous parentheses error will bring up the Local Quick Fix,
@@ -1272,11 +1272,11 @@ Using the menus
 
 When enabled, if [`credo`](https://github.com/rrrene/credo) is not installed as a project dependency, nothing will happen, but if it is installed, `mix credo PATH` will be called on any files after updates have quieted.  Any `credo` check failures will show up as warning annotations
 
-![Warning Annotations](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/credo/external_annotator/Warning%20Annotations.png?raw=true "Warning Annotations")
+![Warning Annotations](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/credo/external_annotator/Warning%20Annotations.png?raw=true "Warning Annotations")
 
 Individual check failures will show the explanation (from `mix credo PATH:LINE(:COLUMN)`) if you hover over the annotation
 
-![Explanation](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/credo/external_annotator/Explanation.png?raw=true "Credo Check Failure Explanation")
+![Explanation](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/credo/external_annotator/Explanation.png?raw=true "Credo Check Failure Explanation")
 
 You can hover over the explanation and click the embedded links to jump to the line (and column) where the failure occurred.
 
@@ -1307,7 +1307,7 @@ If you'd like to run the `mix credo` external annotator when it is disabled, you
 
 You'll be presented with a "Run 'Credo'" dialog
 
-![Run 'Credo'](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/credo/inspection/batch_mode/Run%20Credo%20Custom%20Scope%20Project%20Production%20Files.png?raw=true)
+![Run 'Credo'](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/credo/inspection/batch_mode/Run%20Credo%20Custom%20Scope%20Project%20Production%20Files.png?raw=true)
 
 1. Change the "Inspection scope" from "Whole project", which would include the `deps` to "Custom scope"
 2. Select "Project Production Files" from the "Custom scope" dropdown
@@ -1317,20 +1317,20 @@ The Inspections Result Tool Pane will open and show results as each file is proc
 
 1. Click the ▶ to expand the Credo section to show all warnings
 
-   ![Individual Entry](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/credo/inspection/batch_mode/Individual%20Entry.png?raw=true)
+   ![Individual Entry](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/credo/inspection/batch_mode/Individual%20Entry.png?raw=true)
 2. Click an entry for the details of an individual warning with a code highlighting.
 
-   ![Code Highlighting](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/credo/inspection/batch_mode/Code%20Highlighting.png?raw=true)
+   ![Code Highlighting](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/credo/inspection/batch_mode/Code%20Highlighting.png?raw=true)
 
    The view will show the parts of the file that aren't annotated as collapsed with the discontinuous line number indicating the jumps.
 
    If you click on + collapse markers, you can expand the collapsed sections to see the full context
 
-   ![Expansion](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/credo/inspection/batch_mode/Expansion.png?raw=true)
+   ![Expansion](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/credo/inspection/batch_mode/Expansion.png?raw=true)
 
    Or you can hover over the collapsed section to see a tooltip preview of the expansion
 
-   ![Expansion Preview](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/credo/inspection/batch_mode/Expansion%20Preview.png?raw=true)
+   ![Expansion Preview](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/credo/inspection/batch_mode/Expansion%20Preview.png?raw=true)
 
 #### Configuration
 
@@ -1535,7 +1535,7 @@ Once the annotator is disabled, you can still run the inspection in [batch mode]
 IntelliJ Elixir allows for graphical debugging of `*.ex` files using line breakpoints.
 
 <figure>
-  <img alt="Line breakpoints for debugger can be set in gutter of editor tab." src="/screenshots/Debugger.png?raw=true"/>
+  <img alt="Line breakpoints for debugger can be set in gutter of editor tab." src="https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/Debugger.png?raw=true"/>
   <br/>
   <figcaption>
     Line breakpoints can added by clicking in the left-hand gutter of an
@@ -1924,9 +1924,9 @@ All delimiters that are auto-inserted are also matched for highlighting
 
 Any file with `.eex` as the final extension will be treated as Embedded Elixir ([EEx](https://hexdocs.pm/eex)) templates.  To determine the Template Data Language, the `.eex` extension will be stripped and any remaining extension will be looked up to get the File Type and its associated Language. For example, `*.txt.eex` will be EEx with Plain Text (`.txt`) as the Data Template Language. Likewise, `*.html.eex` will be EEx with HTML as the Data Template Language. There's no need to register `*.txt.eex` or `*.html.eex` or any other `*.DATA_TEMPLATE_LANGUAGE_EXTENSION.eex` pattern explicitly: the nested extension will be looked up using the normal extension setup.
 
-![Form Template](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/eex_templates/Form%20Template.png?raw=true "`lib/*_web/templates/user/form.html.eex` from `mix phx.gen.html Accounts User users name:string age:integer`")
+![Form Template](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/eex_templates/Form%20Template.png?raw=true "`lib/*_web/templates/user/form.html.eex` from `mix phx.gen.html Accounts User users name:string age:integer`")
 
-![Parameter Usage in Form Template](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/eex_templates/Parameter%20Usage%20in%20Form%20Template.png?raw=true "`f` parameter to `fn` passed to `form_for` is highlighted in pink, the parameter highlight color")
+![Parameter Usage in Form Template](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/eex_templates/Parameter%20Usage%20in%20Form%20Template.png?raw=true "`f` parameter to `fn` passed to `form_for` is highlighted in pink, the parameter highlight color")
 
 #### Advanced configuration
 
@@ -1940,7 +1940,7 @@ See [JetBrains Documentation](https://www.jetbrains.com/help/idea/template-data-
 
 #### Settings
 
-![Build, Execution, Deployment > Compiler > Elixir Compiler](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/building/Settings.png?raw=true "Elixir Compiler Settings")
+![Build, Execution, Deployment > Compiler > Elixir Compiler](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/building/Settings.png?raw=true "Elixir Compiler Settings")
 
 * Compile project with mix (use `mix compile` instead of `elixirc` directly)
 * Attach docs (don't use `--no-docs` `elixirc` flag)
@@ -2005,7 +2005,7 @@ With Warnings as Errors Off, the Warnings will appear as Warnings and the build 
     * If compilation is successful, you'll see "Compilation completed successfully" in the Event Log
     * If compilation had errors, you'll see "Compilation completed with N errors and M warnings" in the Event Log and
       the Messages Compile tab will open showing a list of Errors
-      ![Messages Compile](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/building/file/Messages%20Compile.png?raw=true "Messages Compile Individual File Build Errors")
+      ![Messages Compile](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/building/file/Messages%20Compile.png?raw=true "Messages Compile Individual File Build Errors")
 
 #### Project
 
@@ -2016,7 +2016,7 @@ With Warnings as Errors Off, the Warnings will appear as Warnings and the build 
     * If compilation is successful, you'll see "Compilation completed successfully" in the Event Log
     * If compilation had errors, you'll see "Compilation completed with N errors and M warnings" in the Event Log and
       the Messages Compile tab will open showing a list of Errors
-      ![Messages Compile](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/building/file/Messages%20Compile.png?raw=true "Messages Compile Individual File Build Errors")
+      ![Messages Compile](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/building/file/Messages%20Compile.png?raw=true "Messages Compile Individual File Build Errors")
 
 ### Live Templates
 
@@ -2345,7 +2345,7 @@ rescue
    ```
 2. Run > Edit Configurations...
 
-   ![Edit Run Configurations](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/run_debug_configurations/Edit%20Configurations.png?raw=true "Edit Run Configurations")
+   ![Edit Run Configurations](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/Edit%20Configurations.png?raw=true "Edit Run Configurations")
 3. Click +
 4. Select "Distillery Release CLI"
 
@@ -2426,7 +2426,7 @@ Although it is exceedingly rare, as most Elixir projects use `mix`, it is suppor
 
 1. Run > Edit Configuations...
 
-   ![Edit Run Configurations](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/run_debug_configurations/Edit%20Configurations.png?raw=true "Edit Run Configurations")
+   ![Edit Run Configurations](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/Edit%20Configurations.png?raw=true "Edit Run Configurations")
 2. Click +
 3. Select "Elixir"
 
@@ -2466,7 +2466,7 @@ With the Run Configuration defined, you can either Run or Debug `elixir`
 
 1. Run > Edit Configurations...
 
-   ![Edit Run Configurations](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/run_debug_configurations/Edit%20Configurations.png?raw=true "Edit Run Configurations")
+   ![Edit Run Configurations](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/Edit%20Configurations.png?raw=true "Edit Run Configurations")
 2. Click +
 3. Select "IEx"
 
@@ -2485,7 +2485,7 @@ With the Run Configuration defined, you can either Run or Debug the `iex` config
 
 1. Click the Run arrow in the Toolbar to run `iex`
 
-   ![Run](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/run_debug_configurations/iex/running/Toolbar%20Button.png?raw=true "Run Elixir Mix Run Configuration")
+   ![Run](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/iex/running/Toolbar%20Button.png?raw=true "Run Elixir Mix Run Configuration")
 
 ##### Debugging
 
@@ -2505,11 +2505,11 @@ Much like `rake` tasks in Rubymine, this plugin can run `mix` tasks.
 
 1. Run > Edit Configurations...
 
-   ![Edit Run Configurations](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/run_debug_configurations/Edit%20Configurations.png?raw=true "Edit Run Configurations")
+   ![Edit Run Configurations](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/Edit%20Configurations.png?raw=true "Edit Run Configurations")
 2. Click +
 3. Select "Elixir Mix"
 
-   ![Add New Elixir Mix](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/run_debug_configurations/mix_tasks/Add%20New.png?raw=true "Add New Elixir Mix Run Configuration")
+   ![Add New Elixir Mix](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/mix_tasks/Add%20New.png?raw=true "Add New Elixir Mix Run Configuration")
 4. Fill in the "`mix` arguments" starting with the name of the `mix` task followed by any arguments to that task.
 5. (Optionally) fill in "`elixir` arguments" with arguments to `elixir` before it runs `mix`.
 6. (Optionally) fill in "`erl` arguments" with arguments to `erl` before it runs `elixir`.
@@ -2525,11 +2525,11 @@ With the Run Configuration defined, you can either Run or Debug the Mix Task
 
 1. Click the Run arrow in the Toolbar to run the `mix` task
 
-   ![Run](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/run_debug_configurations/mix_tasks/running/Toolbar%20Button.png?raw=true "Run Elixir Mix Run Configuration")
+   ![Run](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/mix_tasks/running/Toolbar%20Button.png?raw=true "Run Elixir Mix Run Configuration")
 2. The Run pane will open, showing the results of the `mix` task.
     * If there is an error with a FILE:LINE stack stack_frame, it will be a clickable link that will take you to that location
 
-      ![Error link](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/run_debug_configurations/mix_tasks/running/Error%20Link.png?raw=true "Clickable Error Link")
+      ![Error link](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/mix_tasks/running/Error%20Link.png?raw=true "Clickable Error Link")
 
 ##### Debugging
 
@@ -2549,7 +2549,7 @@ If you want to run `iex` in the context of the project, you need to run `iex -S 
 
 1. Run > Edit Configurations...
 
-   ![Edit Run Configurations](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/run_debug_configurations/Edit%20Configurations.png?raw=true "Edit Run Configurations")
+   ![Edit Run Configurations](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/Edit%20Configurations.png?raw=true "Edit Run Configurations")
 2. Click +
 3. Select "IEx Mix"
 
@@ -2643,11 +2643,11 @@ end
 
 1. Run > Edit Configurations...
 
-   ![Edit Run Configurations](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/run_debug_configurations/Edit%20Configurations.png?raw=true "Edit Run Configurations")
+   ![Edit Run Configurations](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/Edit%20Configurations.png?raw=true "Edit Run Configurations")
 2. Click +
 3. Select "Elixir Mix ESpec"
 
-   ![Add New Elixir Mix ESpec](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/run_debug_configurations/mix_espec/Add%20New.png?raw=true "Add New Elixir Mix ESpec Run Configuration")
+   ![Add New Elixir Mix ESpec](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/mix_espec/Add%20New.png?raw=true "Add New Elixir Mix ESpec Run Configuration")
 4. Fill in the "`mix espec` arguments" with the argument(s) to pass to `mix espec`.  Normally, this will be list of `*_spec.exs` files, relative to the "Working directory".
 
    **NOTE: Unlike `mix test`, `mix espec` does not support directories as arguments.**
@@ -2665,7 +2665,7 @@ With the Run Configuration defined you can either Run or Debug the `mix espec`s
 
 1. Click the Run arrow in the Toolbar to run the `mix test` task
 2. The Run pane will open showing the Test Results
-   ![Test Results](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/run_debug_configurations/mix_espec/Test%20Results.png?raw=true "Full Green Test Results")
+   ![Test Results](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/mix_espec/Test%20Results.png?raw=true "Full Green Test Results")
 
 ##### Debugging
 
@@ -2691,17 +2691,17 @@ The context menu must know that the the directory, file, or line you are right-c
   3. Hover over "Mark Directory As &gt;"
      * If "Unmark as Test Sources Root" is shown, then the directory is already configured correctly, and create from context will work.
 
-       ![Mark Directory As &gt; Unmark as Test Sources Root](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/run_debug_configurations/mix_espec/mark_directory_as/Unmark%20as%20Test%20Sources%20Root.png?raw=true "Unmark Directory as Test Sources Root")
+       ![Mark Directory As &gt; Unmark as Test Sources Root](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/mix_espec/mark_directory_as/Unmark%20as%20Test%20Sources%20Root.png?raw=true "Unmark Directory as Test Sources Root")
      * If "Test Sources Root" is shown, then the directory need to be configured by clicking that entry
 
-       ![Mark Directory As &gt; Test Sources Root](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/run_debug_configurations/mix_espec/mark_directory_as/Test%20Sources%20Root.png?raw=true "Mark Directory as Test Sources Root")
+       ![Mark Directory As &gt; Test Sources Root](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/mix_espec/mark_directory_as/Test%20Sources%20Root.png?raw=true "Mark Directory as Test Sources Root")
 
 ###### Creating/Running `mix espec` Run Configurations from directory
 
 1. Right-click the directory in the Project pane
 2. Click "Run Mix ExUnit", which will both create the Run Configuration and Run it.
 
-   ![Run Mix ESpec](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/run_debug_configurations/mix_espec/context/directory/Run%20Mix%20ESpec.png?raw=true "Run Mix ESpec from right-clicking directory")
+   ![Run Mix ESpec](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/mix_espec/context/directory/Run%20Mix%20ESpec.png?raw=true "Run Mix ESpec from right-clicking directory")
 
    * If you want to only create the Run Configuration, select "Create Mix ESpec" instead
 
@@ -2725,7 +2725,7 @@ Finally, you can use the editor tabs
 
 1. Right-click the editor tab for the test file you want to run
 
-   ![Run Mix ESpec](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/run_debug_configurations/mix_espec/context/file/Run%20Mix%20ESpec.png?raw=true "Run Mix ESpec from right-clicking file editor tab")
+   ![Run Mix ESpec](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/mix_espec/context/file/Run%20Mix%20ESpec.png?raw=true "Run Mix ESpec from right-clicking file editor tab")
 2. Click "Run Mix ESpec", which will both create the Run Configuration and Run it.
    * If you want to only create the Run Configuration, select "Create Mix ESpec" instead
 
@@ -2735,7 +2735,7 @@ If you want to be able to run a single test, you can create a Run Configuration 
 
 1. Right-click a line in the test file
 
-   ![Run Mix ESpec](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/run_debug_configurations/mix_espec/context/line/Run%20Mix%20ESpec.png?raw=true "Run Mix ESpec from right-clicking line in editor")
+   ![Run Mix ESpec](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/mix_espec/context/line/Run%20Mix%20ESpec.png?raw=true "Run Mix ESpec from right-clicking line in editor")
 2. Click "Run Mix ESpec", which will both create the Run Configuration and Run it.
    * If you want to only create the Run Configuration, select "Create Mix ESpec" instead
 
@@ -2756,11 +2756,11 @@ The Run pane will show Test Results.  If there is a compilation error before or 
 
 1. Run > Edit Configurations...
 
-   ![Edit Run Configurations](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/run_debug_configurations/Edit%20Configurations.png?raw=true "Edit Run Configurations")
+   ![Edit Run Configurations](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/Edit%20Configurations.png?raw=true "Edit Run Configurations")
 2. Click +
 3. Select "Elixir Mix ExUnit"
 
-   ![Add New Elixir Mix ExUnit](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/run_debug_configurations/mix_test/Add%20New.png?raw=true "Add New Elixir Mix ExUnit Run Configuration")
+   ![Add New Elixir Mix ExUnit](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/mix_test/Add%20New.png?raw=true "Add New Elixir Mix ExUnit Run Configuration")
 4. Fill in the "`mix test` arguments" with the argument(s) to pass to `mix test`.  Normally, this will be a directory like `test`, relative to the "Working directory"
 5. (Optionally) fill in "`elixir` arguments" with the arguments to `elixir` before it runs `mix test`.
 6. (Optionally) fill in "`erl` arguments"` with the arguments to `erl` before it runs `elixir`.
@@ -2776,7 +2776,7 @@ With the Run Configuration defined you can either Run or Debug the `mix test`s
 
 1. Click the Run arrow in the Toolbar to run the `mix test` task
 2. The Run pane will open showing the Test Results
-   ![Test Results](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/run_debug_configurations/mix_test/Test%20Results.png?raw=true "Full Green Test Results")
+   ![Test Results](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/mix_test/Test%20Results.png?raw=true "Full Green Test Results")
 
 ##### Debugging
 
@@ -2802,17 +2802,17 @@ The context menu must know that the the directory, file, or line you are right-c
   3. Hover over "Mark Directory As &gt;"
      * If "Unmark as Test Sources Root" is shown, then the directory is already configured correctly, and create from context will work.
 
-       ![Mark Directory As &gt; Unmark as Test Sources Root](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/run_debug_configurations/mix_test/mark_directory_as/Unmark%20as%20Test%20Sources%20Root.png?raw=true "Unmark Directory as Test Sources Root")
+       ![Mark Directory As &gt; Unmark as Test Sources Root](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/mix_test/mark_directory_as/Unmark%20as%20Test%20Sources%20Root.png?raw=true "Unmark Directory as Test Sources Root")
      * If "Test Sources Root" is shown, then the directory need to be configured by clicking that entry
 
-       ![Mark Directory As &gt; Test Sources Root](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/run_debug_configurations/mix_test/mark_directory_as/Test%20Sources%20Root.png?raw=true "Mark Directory as Test Sources Root")
+       ![Mark Directory As &gt; Test Sources Root](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/mix_test/mark_directory_as/Test%20Sources%20Root.png?raw=true "Mark Directory as Test Sources Root")
 
 ###### Creating/Running `mix test` Run Configurations from directory
 
 1. Right-click the directory in the Project pane
 2. Click "Run Mix ExUnit", which will both create the Run Configuration and Run it.
 
-   ![Run Mix ExUnit](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/run_debug_configurations/mix_test/context/directory/Run%20Mix%20ExUnit.png?raw=true "Run Mix ExUnit from right-clicking directory")
+   ![Run Mix ExUnit](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/mix_test/context/directory/Run%20Mix%20ExUnit.png?raw=true "Run Mix ExUnit from right-clicking directory")
 
    * If you want to only create the Run Configuration, select "Create Mix ExUnit" instead
 
@@ -2836,7 +2836,7 @@ Finally, you can use the editor tabs
 
 1. Right-click the editor tab for the test file you want to run
 
-   ![Run Mix ExUnit](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/run_debug_configurations/mix_test/context/file/Run%20Mix%20ExUnit.png?raw=true "Run Mix ExUnit from right-clicking file editor tab")
+   ![Run Mix ExUnit](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/mix_test/context/file/Run%20Mix%20ExUnit.png?raw=true "Run Mix ExUnit from right-clicking file editor tab")
 2. Click "Run Mix ExUnit", which will both create the Run Configuration and Run it.
    * If you want to only create the Run Configuration, select "Create Mix ExUnit" instead
 
@@ -2846,7 +2846,7 @@ If you want to be able to run a single test, you can create a Run Configuration 
 
 1. Right-click a line in the test file
 
-   ![Run Mix ExUnit](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/run_debug_configurations/mix_test/context/line/Run%20Mix%20ExUnit.png?raw=true "Run Mix ExUnit from right-clicking line in editor")
+   ![Run Mix ExUnit](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/run_debug_configurations/mix_test/context/line/Run%20Mix%20ExUnit.png?raw=true "Run Mix ExUnit from right-clicking line in editor")
 2. Click "Run Mix ExUnit", which will both create the Run Configuration and Run it.
    * If you want to only create the Run Configuration, select "Create Mix ExUnit" instead
 
@@ -2863,7 +2863,7 @@ Alternatively, you can use keyboard shortcuts
 
 `.beam` files have 2 editors registered: [decompiled Text](#decompilation-text) and [BEAM Chunks](#beam-chunks)
 
-![`.beam` file Editor Tabs](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/beam_files/Editor%20Tabs.png?raw=true ".beam file Editor Tabs")
+![`.beam` file Editor Tabs](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/Editor%20Tabs.png?raw=true ".beam file Editor Tabs")
 
 #### Decompression
 
@@ -2915,7 +2915,7 @@ This format is generically referred to as [Type-Length-Value](https://en.wikiped
 
 The BEAM Chunks editor tab is subdivided into further tabs, one for each chunk in the `.beam` file.
 
-![BEAM Chunks editor chunk tabs](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/beam_files/beam_chunks/Chunk%20Tabs.png?raw=true "BEAM Chunks editor chunk tabs")
+![BEAM Chunks editor chunk tabs](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/beam_files/beam_chunks/Chunk%20Tabs.png?raw=true "BEAM Chunks editor chunk tabs")
 
 The tabs are listed in the order that the chunks occur in the .beam file.
 
@@ -3772,7 +3772,7 @@ When you start typing inside `{ }` for `alias Prefix.{}` or `import Prefix.{}`, 
 
 Completion uses the same presentation as [Structure](#structure), so you can tell whether the name is function/macro ([Time](#time)), whether it is public/private ([Visibility](#visibility)) and the Module where it is defined.  Between the icons and the Modules is the name itself, which is highlighted in **bold**, the parameters for the call definition follow, so that you can preview the patterns required for the different clauses.
 
-![Function and Macro Calls Completion](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/Function%20and%20Macro%20Calls%20Completion.png?raw=true "Function and Macro Calls Completion")
+![Function and Macro Calls Completion](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/Function%20and%20Macro%20Calls%20Completion.png?raw=true "Function and Macro Calls Completion")
 
 ##### Qualified
 
@@ -4260,51 +4260,51 @@ Rich IDEs can use the Project Structure system to configure Elixir and Erlang SD
 
 With the Elixir SDK setup with an Internal Erlang SDK, you can see the Elixir SDK name and the home path, but unlike other SDKs, there's a dropdown for changing the Internal Erlang SDK.
 
-![Internal Erlang SDK](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/sdk/default/Internal%20Erlang%20SDK.png?raw=true "Internal Erlang SDK")
+![Internal Erlang SDK](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/sdk/default/Internal%20Erlang%20SDK.png?raw=true "Internal Erlang SDK")
 
 You'll notice there is a mix of two different parent paths in Class Paths:
 
 1. Those from the Elixir SDK Home Directory, which are the `lib/APP/ebin` for the `APP`s that ships with Elixir: `eex`, `elixir`, `ex_unit`, `iex`, `logger`, and `mix`.
 
-   ![Elixir SDK Home Directory Class Paths.png](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/sdk/Elixir%20SDK%20Home%20Directory%20Class%20Paths.png?raw=true "Elixir SDK Home Directory Class Paths")
+   ![Elixir SDK Home Directory Class Paths.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/sdk/Elixir%20SDK%20Home%20Directory%20Class%20Paths.png?raw=true "Elixir SDK Home Directory Class Paths")
 
 2. Those from the Internal Erlang SDK Home Directory, which are the `lib/APP-VERSION/ebin` for the `APP`s that ship with OTP.
 
-   ![Erlang SDK Home Directory Class Paths.png](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/sdk/Erlang%20SDK%20Home%20Directory%20Class%20Paths.png?raw=true "Erlang SDK Home Directory Class Paths")
+   ![Erlang SDK Home Directory Class Paths.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/sdk/Erlang%20SDK%20Home%20Directory%20Class%20Paths.png?raw=true "Erlang SDK Home Directory Class Paths")
 
 The Class Paths are combined from the two SDKs because OpenAPI doesn't allow to dynamically delegate to the Internal Erlang SDK when checking for Class Paths to scan for completion and running.  If you change the Internal Erlang SDK in the dropdown, the Class Paths will be updated to remove the old Internal Erlang SDK Class Paths and add the new Internal Erlang SDK Class Paths.
 
 These Class Paths are not just for code completion and search anymore, all paths listed as passed with `-pa` flag to `erl` or `erl.exe` when running `mix`, so that you can mix different versions of OTP applications shipped with different version of OTP, so you can take advantage of the independently updatable OTP apps in the release notes for OTP.
-![Code Paths.png](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/sdk/Code%20Paths.png?raw=true "Code Paths")
+![Code Paths.png](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/sdk/Code%20Paths.png?raw=true "Code Paths")
 
 ##### Default SDK
 
 1. The default SDK for new projects can we set from the Configure menu on Welcome Screen
 2. Hover over "Project Defaults" to see its submenu
 
-   ![Project Defaults](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/sdk/default/Project%20Defaults.png?raw=true "Configure > Project Defaults on the Welcome Screen")
+   ![Project Defaults](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/sdk/default/Project%20Defaults.png?raw=true "Configure > Project Defaults on the Welcome Screen")
 3. Select "Project Structure" from the submenu
 
-   ![Project Structure](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/sdk/default/Project%20Structure.png?raw=true "Configure > Project Defaults > Project Structure on the Welcome Screen")
+   ![Project Structure](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/sdk/default/Project%20Structure.png?raw=true "Configure > Project Defaults > Project Structure on the Welcome Screen")
 4. IntelliJ will start out with no default SDK.  To make the default SDK, an Elixir SDK, Click New
 
-   ![No SDK](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/sdk/default/No%20SDK.png?raw=true "No default SDK")
+   ![No SDK](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/sdk/default/No%20SDK.png?raw=true "No default SDK")
 5. Select "Elixir SDK"
 
-   ![Elixir SDK](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/sdk/default/Elixir%20SDK.png?raw=true "New > Elixir SDK")
+   ![Elixir SDK](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/sdk/default/Elixir%20SDK.png?raw=true "New > Elixir SDK")
 6. You'll get "Cannot Create SDK" message because there are no Erlang SDKs for the Elixir SDK to use as an Internal Erlang SDK.  Click OK to create the Erlang SDK first.
 
-   ![Cannot Create SDK](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/sdk/default/Cannot%20Create%20SDK.png?raw=true "Cannot Create SDK")
+   ![Cannot Create SDK](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/sdk/default/Cannot%20Create%20SDK.png?raw=true "Cannot Create SDK")
 7. You'll be actually prompted to Select Home Directory for the Erlang SDK
    * If you have the [`intellij-erlang`](https://github.com/ignatov/intellij-erlang) plugin [installed](https://plugins.jetbrains.com/plugin/7083-erlang), you'll create an Erlang SDK from it.
 
-     ![Erlang SDK](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/sdk/default/Erlang%20SDK.png?raw=true "Erlang SDK")
+     ![Erlang SDK](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/sdk/default/Erlang%20SDK.png?raw=true "Erlang SDK")
 
      **NOTE: Erlang SDK's default Home Directory favors the _oldest_ version of Erlang installed.  You probably want the newest version.  To manually select the Home Directory, it is the directory that contains the `bin`, `erts-VERSION`, and `lib` subdirectories.  For Homebrew, the path looks like `/usr/local/Cellar/erlang/VERSION/lib/erlang`.  It is important to select the `lib/erlang` directory and not the `VERSION` directory for `intellij-erlang` to accept it as a Home Directory.**
    * If you don't have `intellij-erlang` installed, then you'll create and Erlang for Elixir SDK, which is supplied by this plugin.
 8. With an Erlang SDK available to use as the Internal Erlang SDK, you'll be prompted for the Home Directory for the Elixir SDK.
 
-   ![Elixir SDK Home Directory](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/sdk/default/Elixir%20SDK%20Home%20Directory.png?raw=true "Elixir SDK Home Directory")
+   ![Elixir SDK Home Directory](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/sdk/default/Elixir%20SDK%20Home%20Directory.png?raw=true "Elixir SDK Home Directory")
 
 #### Small IDEs
 
@@ -4328,25 +4328,25 @@ In Small IDEs, Elixir SDKs are tracked as Application Preferences, so any Elixir
 1. Open Preferences > Languages & Frameworks > Elixir > SDKs
 2. Click `+` to add a new Elixir SDK
 
-   ![Add SDK](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/sdk/small_ides/Add%20SDK.png?raw=true "Add SDK")
+   ![Add SDK](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/sdk/small_ides/Add%20SDK.png?raw=true "Add SDK")
 3. If you don't already have an Erlang SDK for Elixir SDK setup, you'll need to create one first.
 
-   ![Cannot Create SDK](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/sdk/small_ides/Cannot%20Create%20SDK.png?raw=true "Cannot Create SDK")
+   ![Cannot Create SDK](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/sdk/small_ides/Cannot%20Create%20SDK.png?raw=true "Cannot Create SDK")
 4. You'll be prompted with the default path for the most recent version of Erlang installed.
 
-   ![Select Home Directory for Erlang SDK for Elixir SDK](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/sdk/small_ides/Select%20Home%20Directory%20for%20Erlang%20SDK%20for%20Elixir%20SDK.png?raw=true "Select Home Directory for Erlang SDK for Elixir SDK")
+   ![Select Home Directory for Erlang SDK for Elixir SDK](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/sdk/small_ides/Select%20Home%20Directory%20for%20Erlang%20SDK%20for%20Elixir%20SDK.png?raw=true "Select Home Directory for Erlang SDK for Elixir SDK")
 
    You can change directory to a select a different version.  The home directory for "Erlang SDK for Elixir SDK" for Homebrew is **NOT** `/usr/local/Cellar/erlang/VERSION`, but `/usr/local/Cellar/erlang/VERSION/lib/erlang` due to where the OTP app `ebin` directories are located.
 5. Click OK to create the Erlang SDK for Elixir SDK.
 6. With at least one Erlang SDK for Elixir SDK setup, you'll be prompted with the default path for the most recent version of Elixir installed.
 
-   ![Select Home Directory for Elixir SDK](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/sdk/small_ides/Select%20Home%20Directory%20for%20Elixir%20SDK.png?raw=true "Select Home Directory for Elixir SDK")
+   ![Select Home Directory for Elixir SDK](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/sdk/small_ides/Select%20Home%20Directory%20for%20Elixir%20SDK.png?raw=true "Select Home Directory for Elixir SDK")
 7. Click OK to create the Elixir SDK.
 8. Click Apply to save the Preferences changes or OK to save and close.
 
 You can further customize the Elixir SDK by selecting its name from the left list.
 
-![SDK](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/sdk/small_ides/SDK.png?raw=true "SDK")
+![SDK](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/sdk/small_ides/SDK.png?raw=true "SDK")
 
 * Change Home Path
 * Change Internal Erlang SDK
@@ -4358,7 +4358,7 @@ If you want to change the Internal Erlang SDK, you'll need to create a new Erlan
 
 1. Open Preferences > Languages & Frameworks > Elixir > Internal SDKs
 
-   ![Internal Erlang SDK](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/features/sdk/small_ides/Internal%20Erlang%20SDK.png?raw=true "Internal Erlang SDK")
+   ![Internal Erlang SDK](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/features/sdk/small_ides/Internal%20Erlang%20SDK.png?raw=true "Internal Erlang SDK")
 2. Follow the same steps as above to create an SDK
 
 ### Structure
@@ -4374,7 +4374,7 @@ You can view the structure of the currently open editor tab using the Structure 
 
 #### Buttons
 
-![Structure Buttons](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/structure/Buttons.png?raw=true "Sort By Time, Sort By Visibility, Sort Alphabetically, Show Used, Expand All, Collapse All, Autoscroll to Source, Autoscroll from Source")
+![Structure Buttons](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/structure/Buttons.png?raw=true "Sort By Time, Sort By Visibility, Sort Alphabetically, Show Used, Expand All, Collapse All, Autoscroll to Source, Autoscroll from Source")
 
 The buttons in the Structure tool are broken into 4 categories:
 * [Sorters](#sorters)
@@ -4384,7 +4384,7 @@ The buttons in the Structure tool are broken into 4 categories:
 
 ##### Sorters
 
-![Structure Sorter Buttons](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/structure/button/Sorters.png?raw=true "Sort By Time, Sort By Visibility, Sort Alphabetically")
+![Structure Sorter Buttons](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/structure/button/Sorters.png?raw=true "Sort By Time, Sort By Visibility, Sort Alphabetically")
 
 <table>
   <thead>
@@ -4444,7 +4444,7 @@ Visibility, then in each Visibility group, they are sorted by name.**
 
 ##### Providers
 
-![Structure Provider Buttons](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/structure/button/Providers.png?raw=true "Providers")
+![Structure Provider Buttons](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/structure/button/Providers.png?raw=true "Providers")
 
 The providers add nodes not in the text of the file, but that will appear in the compiled Module.
 
@@ -4474,7 +4474,7 @@ The providers add nodes not in the text of the file, but that will appear in the
 
 ##### Expanders
 
-![Structure Expander Buttons](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/structure/button/Expanders.png?raw=true "Expanders")
+![Structure Expander Buttons](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/structure/button/Expanders.png?raw=true "Expanders")
 
 The expanders expand or collapse all the elements in the Structure tool window.
 
@@ -4514,7 +4514,7 @@ The expanders expand or collapse all the elements in the Structure tool window.
 
 ##### Autoscrollers
 
-![Structure Autoscroller Buttons](https://github.com/KronicDeth/intellij-elixir/tree/master/screenshots/structure/button/Autoscrollers.png?raw=true "Autoscrollers")
+![Structure Autoscroller Buttons](https://raw.githubusercontent.com/KronicDeth/intellij-elixir/master/screenshots/structure/button/Autoscrollers.png?raw=true "Autoscrollers")
 
 The autoscrollers link together the editor tab's location and the Structure tool windows selected element.
 
