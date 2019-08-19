@@ -62,7 +62,7 @@ I'd like to thank those who have donated to help support this project.
 * Jake Becker ([@JakeBecker](https://github.com/JakeBecker))
 * Tynes Consulting
 * Christian Nelson ([@christiannelson](https://github.com/christiannelson))
-* Robin Hillard ([@robinhillard](https://github.com/robinhillard)) of [rocketboots.com](http://www.rocketboots.com)
+* Robin Hilliard ([@robinhilliard](https://github.com/robinhilliard)) of [rocketboots.com](http://www.rocketboots.com)
 * Daniel Temme ([@dmt](https://github.com/dmt))
 * Jean-Francois Cloutier ([@jfcloutier](https://github.com/jfcloutier))
 * McHughson Chambers ([@GrayBeamTechnology](https://github.com/GrayBeamTechnology))
