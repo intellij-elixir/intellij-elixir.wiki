@@ -1,5 +1,4 @@
-Table of Contents
-=================
+
   * IDEs
   * Features
   * Installation
