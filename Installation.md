@@ -1,5 +1,3 @@
-## Installation
-
 ### Stable releases
 
 #### Inside IDE using JetBrains repository
