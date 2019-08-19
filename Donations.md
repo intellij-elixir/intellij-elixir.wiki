@@ -20,7 +20,7 @@ I'd like to thank those who have donated to help support this project.
 ![](https://github.com/brandonmenc.png?size=40)
 ![](https://github.com/smeevil.png?size=40)
 ![](https://github.com/christiannelson.png?size=40)
-![](https://github.com/robinhillard.png?size=40)
+![](https://github.com/robinhilliard.png?size=40)
 ![](https://github.com/dmt.png?size=40)
 ![](https://github.com/jfcloutier.png?size=40)
 ![](https://github.com/GrayBeamTechnology.png?size=40)
