@@ -14,7 +14,7 @@
 
 ##### In browser
 
-1. Go to [releases](https://github.com/KronicDeth/intellij-elixir/releases).
+1. Go to [releases](https://linkify.me/RPmjQtI).
 2. Download the latest release zip.
 
 ##### In IDE
@@ -57,7 +57,7 @@ With the `canary` repository setup:
 
 ##### In browser
 
-1. Go to [releases](https://github.com/KronicDeth/intellij-elixir/releases).
+1. Go to [releases](https://linkify.me/RPmjQtI).
 2. Download the latest pre-release zip.
 
 ##### In IDE
